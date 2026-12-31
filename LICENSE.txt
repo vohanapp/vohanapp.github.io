@@ -1,0 +1,30 @@
+VOHAN licence
+Copyright (c) 2026 Chidubem Celestine Chidalu. All rights reserved.
+
+VOHAN is free to use, but it is not open source.
+
+You may:
+- use VOHAN for free on your own devices
+- give the VOHAN installer to other people for free, exactly as you got it
+
+Without written permission from Chidubem Celestine Chidalu, you may not:
+- sell VOHAN, rent it, or charge people for it
+- change it, rename it, or present it as your own
+- copy its code or design, take it apart, or make another version from it
+- use the VOHAN name or logo for something else
+
+These limits don't apply where the law gives you the right to do more.
+
+VOHAN is provided "as is", without a warranty of any kind. As far as the law
+allows, the author isn't responsible for lost files, damage, or any other
+problem that comes from using it.
+
+The open-source parts inside VOHAN belong to their own makers and keep their
+own licences. Nothing here changes those licences. They are in licences.txt.
+
+This licence also covers the VOHAN website: its words, pictures and design. The
+laptop model on it is "macbook pro M3 16 inch 2024" by jackbaeten, under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed for the site.
+
+To ask for permission, write at https://github.com/vohanapp/VOHAN/issues
+(messages there are public).

@@ -1,0 +1,5 @@
+Contact: https://github.com/vohanapp/VOHAN/security
+Expires: 2027-12-30T23:00:00.000Z
+Preferred-Languages: en
+Canonical: https://vohanapp.github.io/.well-known/security.txt
+Policy: https://github.com/vohanapp/VOHAN/blob/main/SECURITY.md
